@@ -1,8 +1,8 @@
 cask "font-automata-mono" do
-  version "62ba4fcedff6327121c5da7147ce82c728ca8f04"
+  version "4f8cb3a167943f8c5e0b0bc509f1dd965f62dd04"
   sha256 :no_check
 
-  url "https://github.com/nanxstats/automata-mono/archive/62ba4fcedff6327121c5da7147ce82c728ca8f04.tar.gz"
+  url "https://github.com/nanxstats/automata-mono/archive/4f8cb3a167943f8c5e0b0bc509f1dd965f62dd04.tar.gz"
   name "Automata Mono"
   desc "Roboto Mono with customized glyphs and programming ligatures"
   homepage "https://github.com/nanxstats/automata-mono"
