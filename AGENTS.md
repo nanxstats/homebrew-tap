@@ -29,6 +29,10 @@ application casks, and font casks for macOS and Linux. Keep formulae in
   `depends_on arch: :arm64` and the `postflight_steps` that remove
   `bin/tools/x86_64`. On each update, set `depends_on macos:` to the highest
   `minos` reported by `vtool -show-build` for the tools in `bin/tools/aarch64`.
+- `rstudio` must install and uninstall without administrator privileges. Keep
+  `target: "~/Applications/RStudio.app"` so the app never moves into
+  `/Applications`, and keep `depends_on arch: :arm64`. Do not add an R
+  dependency or caveats that recommend a particular R installation.
 - Fonts are casks, not formulae. Homebrew installs `font` artifacts into
   `~/Library/Fonts` on macOS and `${XDG_DATA_HOME:-~/.local/share}/fonts` on
   Linux.

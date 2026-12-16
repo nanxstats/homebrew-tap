@@ -31,6 +31,7 @@ Rust is not a runtime dependency.
 
 ```sh
 brew install --cask nanxstats/tap/quarto
+brew install --cask nanxstats/tap/rstudio
 ```
 
 The official Homebrew casks for these applications require administrator
@@ -40,6 +41,10 @@ Silicon Macs only.
 - `quarto` installs the CLI from the release tarball instead of the `.pkg`
   installer, links `quarto` into Homebrew's `bin` directory, and removes the
   bundled Intel copies of its tools.
+- `rstudio` installs `RStudio.app` into `~/Applications` instead of
+  `/Applications`, regardless of `--appdir`. It does not depend on or suggest
+  a particular R installation, so R can come from CRAN,
+  [rig](https://github.com/r-lib/rig), or anywhere else.
 
 To switch from an official cask, uninstall it first (one last time with an
 administrator password), then install the cask from this tap:
@@ -47,6 +52,9 @@ administrator password), then install the cask from this tap:
 ```sh
 brew uninstall --cask quarto
 brew install --cask nanxstats/tap/quarto
+
+brew uninstall --cask rstudio
+brew install --cask nanxstats/tap/rstudio
 ```
 
 ## Font casks
