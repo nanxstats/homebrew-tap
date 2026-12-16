@@ -1,6 +1,6 @@
 # Nan Homebrew Tap
 
-Homebrew formulae and font casks maintained by Nan Xiao.
+Homebrew formulae, application casks, and font casks maintained by Nan Xiao.
 
 The fully qualified installation commands below automatically add this tap on
 first use. No separate setup is required. To add the tap before installing
@@ -26,6 +26,28 @@ The Python formulae use an isolated Homebrew virtual environment backed by
 `python@3.14`. The Rust formulae build with Homebrew's `rust` formula as a
 build-only dependency. They do not use or modify a `rustup` installation, and
 Rust is not a runtime dependency.
+
+## Application casks
+
+```sh
+brew install --cask nanxstats/tap/quarto
+```
+
+The official Homebrew casks for these applications require administrator
+privileges. These casks install and uninstall without them, and support Apple
+Silicon Macs only.
+
+- `quarto` installs the CLI from the release tarball instead of the `.pkg`
+  installer, links `quarto` into Homebrew's `bin` directory, and removes the
+  bundled Intel copies of its tools.
+
+To switch from an official cask, uninstall it first (one last time with an
+administrator password), then install the cask from this tap:
+
+```sh
+brew uninstall --cask quarto
+brew install --cask nanxstats/tap/quarto
+```
 
 ## Font casks
 

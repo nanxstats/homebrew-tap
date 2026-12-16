@@ -2,9 +2,9 @@
 
 ## Repository purpose
 
-This is the `nanxstats/tap` Homebrew tap. It distributes CLI formulae and
-font casks for macOS and Linux. Keep formulae in `Formula/` and font casks
-in `Casks/`.
+This is the `nanxstats/tap` Homebrew tap. It distributes CLI formulae,
+application casks, and font casks for macOS and Linux. Keep formulae in
+`Formula/` and casks in `Casks/`.
 
 ## Packaging conventions
 
@@ -23,6 +23,12 @@ in `Casks/`.
 - `bisectrunk` needs Git at runtime, but do not declare Git as a dependency;
   Homebrew treats it as always available.
 - `revdeprun` is supported only on Linux and must keep `depends_on :linux`.
+- `quarto` must install and uninstall without administrator privileges. Use the
+  release `quarto-<version>-macos.tar.gz` archive with a `binary` artifact,
+  never the `.pkg` installer. It supports Apple Silicon only: keep
+  `depends_on arch: :arm64` and the `postflight_steps` that remove
+  `bin/tools/x86_64`. On each update, set `depends_on macos:` to the highest
+  `minos` reported by `vtool -show-build` for the tools in `bin/tools/aarch64`.
 - Fonts are casks, not formulae. Homebrew installs `font` artifacts into
   `~/Library/Fonts` on macOS and `${XDG_DATA_HOME:-~/.local/share}/fonts` on
   Linux.
