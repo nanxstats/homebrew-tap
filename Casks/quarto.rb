@@ -1,6 +1,6 @@
 cask "quarto" do
-  version "1.11.9"
-  sha256 "9fc24881f637612d80edbf16d62f01001fc7945a9a0c6ac247199002901e0a6d"
+  version "1.11.10"
+  sha256 "aa374b5a9ca579698932daa00e330bf53917f8043bf963685ce126b7d51fa86f"
 
   url "https://github.com/quarto-dev/quarto-cli/releases/download/v#{version}/quarto-#{version}-macos.tar.gz"
   name "Quarto"
