@@ -1,6 +1,6 @@
 cask "rstudio" do
-  version "2026.11.0,203"
-  sha256 "8af768450f9f38586bf48958d348b41ffc4f3d42c9d225cb6d4f2b8e8b986135"
+  version "2026.12.1,304"
+  sha256 "69823c2f86543ddf6cece2f5afecbc2ccd762fb3c588e2546d4e0b86a260f0c8"
 
   url "https://download1.rstudio.org/electron/macos/RStudio-#{version.csv.first}-#{version.csv.second}.dmg"
   name "RStudio"
