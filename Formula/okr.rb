@@ -1,8 +1,8 @@
 class Okr < Formula
   desc "Reproducible R source context for coding agents"
   homepage "https://nanx.me/okr/"
-  url "https://static.crates.io/crates/okr/okr-0.1.14.crate"
-  sha256 "2c87ecc2e4982e2cd64148105f50ec4e4c9eb4e58a9c5a2b4efd9cffea899bba"
+  url "https://static.crates.io/crates/okr/okr-0.1.15.crate"
+  sha256 "1c285b5ef05038d0295ce9a2a3492bf20a45d4f61821df455af663202462a2a1"
   license "MIT"
   head "https://github.com/nanxstats/okr.git", branch: "main"
 
